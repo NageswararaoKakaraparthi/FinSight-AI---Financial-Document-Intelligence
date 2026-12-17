@@ -490,11 +490,3 @@ Additional engineering artifacts are included in [`docs/`](./docs):
 - [`docs/TESTING_STRATEGY.md`](./docs/TESTING_STRATEGY.md) — QA & Test Isolation Strategy
 - [`docs/DEPLOYMENT_PLAN.md`](./docs/DEPLOYMENT_PLAN.md) — Cloud & Local Deployment Runbook
 
-**Try These Questions After Loading `sample_documents/`:**
-- *What was the company's total revenue in 2025?*
-- *Compare revenue and net profit across two financial years.*
-- *What are the company's major liabilities?*
-- *Explain the company's cash flow position.*
-- *What was the year-over-year revenue growth?*
-- *Summarize the management discussion section.*
-- *Identify the major financial risks mentioned in the report.*
